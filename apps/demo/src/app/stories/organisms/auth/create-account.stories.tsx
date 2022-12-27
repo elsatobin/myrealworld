@@ -3,11 +3,8 @@ export default {
 };
 
 export const CreateAccount = () => (
-  <div className="auth-page">
+  <dialog id="create-account-dialog" className="auth-page">
     <h1 className="auth-title">Create account</h1>
-    <a className="rl-link-underlined" href="">
-      Have an account?
-    </a>
 
     <form method="dialog" className="auth-form">
       <fieldset className="rl-form-group">
@@ -34,5 +31,9 @@ export const CreateAccount = () => (
         Create
       </button>
     </form>
-  </div>
+
+    <a className="rl-link-underlined" href="">
+      Have an account?
+    </a>
+  </dialog>
 );
